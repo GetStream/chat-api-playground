@@ -19,6 +19,6 @@
   "homepage": "https://github.com/GetStream/chat-api-playground#readme",
   "dependencies": {
     "dotenv": "^8.2.0",
-    "stream-chat": "^2.11.5"
+    "stream-chat": "^9.50.2"
   }
 }
